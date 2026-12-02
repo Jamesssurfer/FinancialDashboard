@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:42:56.056Z",
+  "updated": "2026-12-02T15:12:33.443Z",
   "groups": {
     "headline": [
       "cpi_yoy",
@@ -8357,23 +8357,23 @@
       "key": "ism_mfg",
       "label": "ISM Manufacturing Prices Paid",
       "unit": "index",
-      "current": 75.2,
-      "currentDate": "2026-10-01",
+      "current": 70.2,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 58,
-        "date": "2025-10-01"
+        "value": 58.5,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 45.1,
-        "date": "2023-10-01"
+        "value": 49.9,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 85.7,
-        "date": "2021-10-01"
+        "value": 82.4,
+        "date": "2021-11-01"
       },
       "y10": {
         "value": 54.5,
-        "date": "2016-10-01"
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -8895,6 +8895,10 @@
         {
           "date": "2026-10-01",
           "value": 75.2
+        },
+        {
+          "date": "2026-11-01",
+          "value": 70.2
         }
       ],
       "direction": "up"
