@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:43:09.871Z",
+  "updated": "2026-12-02T15:12:45.725Z",
   "groups": {
     "headline": [
       "u3_rate",
@@ -4261,23 +4261,23 @@
       "key": "jolts_openings",
       "label": "JOLTS Job Openings",
       "unit": "count",
-      "current": 7520000,
-      "currentDate": "2026-10-01",
+      "current": 7740000,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 7660000,
-        "date": "2025-10-01"
+        "value": 7670000,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 9550000,
-        "date": "2023-10-01"
+        "value": 8730000,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 10440000,
-        "date": "2021-10-01"
+        "value": 11030000,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 5490000,
-        "date": "2016-10-01"
+        "value": 5530000,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -4799,9 +4799,13 @@
         {
           "date": "2026-10-01",
           "value": 7520000
+        },
+        {
+          "date": "2026-11-01",
+          "value": 7740000
         }
       ],
-      "direction": "down"
+      "direction": "up"
     },
     "unemployed": {
       "key": "unemployed",
