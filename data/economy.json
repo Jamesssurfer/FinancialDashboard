@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:14:12.622Z",
+  "updated": "2026-12-03T15:03:48.190Z",
   "groups": {
     "headline": [
       "real_gdp_growth",
@@ -6069,23 +6069,23 @@
       "key": "ism_svc_pmi",
       "label": "ISM Services PMI",
       "unit": "index",
-      "current": 54.5,
-      "currentDate": "2026-10-01",
+      "current": 55.8,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 52.4,
-        "date": "2025-10-01"
+        "value": 52.6,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 51.8,
-        "date": "2023-10-01"
+        "value": 52.7,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 66.7,
-        "date": "2021-10-01"
+        "value": 69.1,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 54.8,
-        "date": "2016-10-01"
+        "value": 57.2,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -6607,6 +6607,10 @@
         {
           "date": "2026-10-01",
           "value": 54.5
+        },
+        {
+          "date": "2026-11-01",
+          "value": 55.8
         }
       ],
       "direction": "up"
@@ -6615,23 +6619,23 @@
       "key": "ism_composite",
       "label": "ISM Synthetic Composite PMI",
       "unit": "index",
-      "current": 54.7,
-      "currentDate": "2026-10-01",
+      "current": 55.72,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 51.660000000000004,
-        "date": "2025-10-01"
+        "value": 51.720000000000006,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 50.78,
-        "date": "2023-10-01"
+        "value": 51.50000000000001,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 65.52000000000001,
-        "date": "2021-10-01"
+        "value": 67.5,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 54.220000000000006,
-        "date": "2016-10-01"
+        "value": 56.400000000000006,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -7153,6 +7157,10 @@
         {
           "date": "2026-10-01",
           "value": 54.7
+        },
+        {
+          "date": "2026-11-01",
+          "value": 55.72
         }
       ],
       "direction": "up"
