@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:03:56.310Z",
+  "updated": "2026-12-05T08:33:08.464Z",
   "groups": {
     "headline": [
       "uom_sentiment",
@@ -1681,23 +1681,23 @@
       "key": "prelim_uom",
       "label": "Prelim UoM Consumer Sentiment",
       "unit": "index",
-      "current": 51,
-      "currentDate": "2026-11-01",
+      "current": 55.7,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 50.3,
-        "date": "2025-11-01"
+        "value": 53.3,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 60.4,
-        "date": "2023-11-01"
+        "value": 69.4,
+        "date": "2023-12-01"
       },
       "y5": {
-        "value": 66.8,
-        "date": "2021-11-01"
+        "value": 70.4,
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 91.6,
-        "date": "2016-11-01"
+        "value": 98,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -2223,6 +2223,10 @@
         {
           "date": "2026-11-01",
           "value": 51
+        },
+        {
+          "date": "2026-12-01",
+          "value": 55.7
         }
       ],
       "direction": "up"
