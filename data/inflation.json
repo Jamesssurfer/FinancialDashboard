@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:03:31.579Z",
+  "updated": "2026-12-05T08:32:49.444Z",
   "groups": {
     "headline": [
       "cpi_yoy",
@@ -5643,23 +5643,23 @@
       "key": "avg_hourly_mom",
       "label": "Average Hourly Earnings M/M",
       "unit": "pct",
-      "current": 0.004,
-      "currentDate": "2026-10-01",
+      "current": 0.002,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.002,
-        "date": "2025-10-01"
+        "value": 0.001,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 0.002,
-        "date": "2023-10-01"
+        "value": 0.004,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.004,
-        "date": "2021-10-01"
+        "value": 0.003,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.004,
-        "date": "2016-10-01"
+        "value": -0.001,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -6181,6 +6181,10 @@
         {
           "date": "2026-10-01",
           "value": 0.004
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.002
         }
       ],
       "direction": "up"
@@ -7807,23 +7811,23 @@
       "key": "uom",
       "label": "UoM Inflation Expectation",
       "unit": "pct",
-      "current": 0.037,
-      "currentDate": "2026-11-01",
+      "current": 0.035,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 0.045,
-        "date": "2025-11-01"
+        "value": 0.042,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 0.045,
-        "date": "2023-11-01"
+        "value": 0.031,
+        "date": "2023-12-01"
       },
       "y5": {
-        "value": 0.049,
-        "date": "2021-11-01"
+        "value": 0.048,
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 0.024,
-        "date": "2016-11-01"
+        "value": 0.022,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -8349,6 +8353,10 @@
         {
           "date": "2026-11-01",
           "value": 0.037
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.035
         }
       ],
       "direction": "down"
