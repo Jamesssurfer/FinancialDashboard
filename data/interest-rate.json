@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:02:00.812Z",
+  "updated": "2026-12-09T03:00:30.801Z",
   "countries": [
     {
       "key": "uk",
@@ -11765,6 +11765,10 @@
         {
           "date": "2026-11-01",
           "value": 0.0275
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.03
         }
       ],
       "inflationRateSeries": [
@@ -12756,23 +12760,23 @@
         }
       ],
       "interestRateSnapshot": {
-        "current": 0.0275,
-        "currentDate": "2026-11-01",
+        "current": 0.03,
+        "currentDate": "2026-12-01",
         "y1": {
           "value": 0.0225,
-          "date": "2025-11-01"
+          "date": "2025-12-01"
         },
         "y3": {
           "value": 0.055,
-          "date": "2023-11-01"
+          "date": "2023-12-01"
         },
         "y5": {
           "value": 0.0075,
-          "date": "2021-11-01"
+          "date": "2021-12-01"
         },
         "y10": {
           "value": 0.0175,
-          "date": "2016-11-01"
+          "date": "2016-12-01"
         }
       },
       "inflationRateSnapshot": {
