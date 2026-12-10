@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:36:51.319Z",
+  "updated": "2026-12-10T14:26:42.607Z",
   "groups": {
     "headline": [
       "cpi_yoy",
@@ -32,23 +32,23 @@
       "key": "cpi_yoy",
       "label": "CPI Y/Y",
       "unit": "pct",
-      "current": 0.0405,
-      "currentDate": "2026-10-01",
+      "current": 0.037,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.0285,
-        "date": "2025-10-01"
+        "value": 0.027,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 0.032,
-        "date": "2023-10-01"
+        "value": 0.031,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.062,
-        "date": "2021-10-01"
+        "value": 0.068,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.016,
-        "date": "2016-10-01"
+        "value": 0.017,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -570,6 +570,10 @@
         {
           "date": "2026-10-01",
           "value": 0.0405
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.037
         }
       ],
       "direction": "up"
@@ -578,23 +582,23 @@
       "key": "core_cpi_yoy",
       "label": "Core CPI Y/Y",
       "unit": "pct",
-      "current": 0.027,
-      "currentDate": "2026-10-01",
+      "current": 0.029,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.028,
-        "date": "2025-10-01"
+        "value": 0.026,
+        "date": "2025-11-01"
       },
       "y3": {
         "value": 0.04,
-        "date": "2023-10-01"
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.046,
-        "date": "2021-10-01"
+        "value": 0.049,
+        "date": "2021-11-01"
       },
       "y10": {
         "value": 0.021,
-        "date": "2016-10-01"
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -1116,9 +1120,13 @@
         {
           "date": "2026-10-01",
           "value": 0.027
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.029
         }
       ],
-      "direction": "down"
+      "direction": "up"
     },
     "core_pce_yoy": {
       "key": "core_pce_yoy",
@@ -1670,23 +1678,23 @@
       "key": "cpi_mom",
       "label": "CPI M/M",
       "unit": "pct",
-      "current": 0.004,
-      "currentDate": "2026-10-01",
+      "current": -0.001,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.0005,
-        "date": "2025-10-01"
+        "value": 0.0015,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 0,
-        "date": "2023-10-01"
+        "value": 0.001,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.009,
-        "date": "2021-10-01"
+        "value": 0.008,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.004,
-        "date": "2016-10-01"
+        "value": 0.002,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -2208,31 +2216,35 @@
         {
           "date": "2026-10-01",
           "value": 0.004
+        },
+        {
+          "date": "2026-11-01",
+          "value": -0.001
         }
       ],
-      "direction": "up"
+      "direction": "down"
     },
     "core_cpi_mom": {
       "key": "core_cpi_mom",
       "label": "Core CPI M/M",
       "unit": "pct",
-      "current": 0.003,
-      "currentDate": "2026-10-01",
+      "current": 0.002,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.003,
-        "date": "2025-10-01"
+        "value": 0.001,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": 0.002,
-        "date": "2023-10-01"
+        "value": 0.003,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.006,
-        "date": "2021-10-01"
+        "value": 0.005,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.001,
-        "date": "2016-10-01"
+        "value": 0.002,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -2754,9 +2766,13 @@
         {
           "date": "2026-10-01",
           "value": 0.003
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.002
         }
       ],
-      "direction": "flat"
+      "direction": "up"
     },
     "ppi_mom": {
       "key": "ppi_mom",
