@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:48:15.810Z",
+  "updated": "2026-12-17T02:34:58.006Z",
   "groups": {
     "headline": [
       "real_gdp_growth",
@@ -7173,15 +7173,15 @@
       "key": "flash_mfg_pmi",
       "label": "Flash Manufacturing PMI",
       "unit": "index",
-      "current": 54.5,
-      "currentDate": "2026-11-01",
+      "current": 52.2,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 51.9,
-        "date": "2025-11-01"
+        "value": 51.8,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 49.4,
-        "date": "2023-11-01"
+        "value": 48.2,
+        "date": "2023-12-01"
       },
       "y5": null,
       "y10": null,
@@ -7409,6 +7409,10 @@
         {
           "date": "2026-11-01",
           "value": 54.5
+        },
+        {
+          "date": "2026-12-01",
+          "value": 52.2
         }
       ],
       "direction": "up"
@@ -7417,15 +7421,15 @@
       "key": "flash_svc_pmi",
       "label": "Flash Services PMI",
       "unit": "index",
-      "current": 54.7,
-      "currentDate": "2026-11-01",
+      "current": 51.7,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 55,
-        "date": "2025-11-01"
+        "value": 52.9,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 50.8,
-        "date": "2023-11-01"
+        "value": 51.3,
+        "date": "2023-12-01"
       },
       "y5": null,
       "y10": null,
@@ -7653,6 +7657,10 @@
         {
           "date": "2026-11-01",
           "value": 54.7
+        },
+        {
+          "date": "2026-12-01",
+          "value": 51.7
         }
       ],
       "direction": "down"
@@ -7661,15 +7669,15 @@
       "key": "flash_composite",
       "label": "Flash Composite PMI",
       "unit": "index",
-      "current": 54.6,
-      "currentDate": "2026-11-01",
+      "current": 51.3,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 54.8,
-        "date": "2025-11-01"
+        "value": 53,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 50.7,
-        "date": "2023-11-01"
+        "value": 51,
+        "date": "2023-12-01"
       },
       "y5": null,
       "y10": null,
@@ -7897,6 +7905,10 @@
         {
           "date": "2026-11-01",
           "value": 54.6
+        },
+        {
+          "date": "2026-12-01",
+          "value": 51.3
         }
       ],
       "direction": "down"
