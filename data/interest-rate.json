@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:35:06.509Z",
+  "updated": "2026-12-17T14:42:50.432Z",
   "countries": [
     {
       "key": "uk",
@@ -537,6 +537,10 @@
         },
         {
           "date": "2026-11-01",
+          "value": 0.04
+        },
+        {
+          "date": "2026-12-01",
           "value": 0.04
         }
       ],
@@ -1538,22 +1542,22 @@
       ],
       "interestRateSnapshot": {
         "current": 0.04,
-        "currentDate": "2026-11-01",
+        "currentDate": "2026-12-01",
         "y1": {
-          "value": 0.04,
-          "date": "2025-11-01"
+          "value": 0.0375,
+          "date": "2025-12-01"
         },
         "y3": {
           "value": 0.0525,
-          "date": "2023-11-01"
+          "date": "2023-12-01"
         },
         "y5": {
-          "value": 0.001,
-          "date": "2021-11-01"
+          "value": 0.0025,
+          "date": "2021-12-01"
         },
         "y10": {
           "value": 0.0025,
-          "date": "2016-11-01"
+          "date": "2016-12-01"
         }
       },
       "inflationRateSnapshot": {
@@ -10232,6 +10236,10 @@
         {
           "date": "2026-11-01",
           "value": 0.0265
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.029
         }
       ],
       "inflationRateSeries": [
@@ -11231,23 +11239,23 @@
         }
       ],
       "interestRateSnapshot": {
-        "current": 0.0265,
-        "currentDate": "2026-11-01",
+        "current": 0.029,
+        "currentDate": "2026-12-01",
         "y1": {
           "value": 0.0215,
-          "date": "2025-11-01"
+          "date": "2025-12-01"
         },
         "y3": {
           "value": 0.045,
-          "date": "2023-11-01"
+          "date": "2023-12-01"
         },
         "y5": {
           "value": 0,
-          "date": "2021-11-01"
+          "date": "2021-12-01"
         },
         "y10": {
           "value": 0,
-          "date": "2016-11-01"
+          "date": "2016-12-01"
         }
       },
       "inflationRateSnapshot": {
