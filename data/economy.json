@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:48:07.149Z",
+  "updated": "2026-12-17T00:48:15.810Z",
   "groups": {
     "headline": [
       "real_gdp_growth",
@@ -796,23 +796,23 @@
       "key": "retail_sales",
       "label": "Retail Sales",
       "unit": "pct",
-      "current": 0.002,
-      "currentDate": "2026-10-01",
+      "current": 0,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": -0.0015583,
-        "date": "2025-10-01"
+        "value": 0.0050161,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": -0.0047215,
-        "date": "2023-10-01"
+        "value": -0.0011951,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.0146013,
-        "date": "2021-10-01"
+        "value": 0.0101863,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.0017459,
-        "date": "2016-10-01"
+        "value": 0.0000992,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -1334,9 +1334,13 @@
         {
           "date": "2026-10-01",
           "value": 0.002
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
         }
       ],
-      "direction": "up"
+      "direction": "down"
     },
     "advance_gdp": {
       "key": "advance_gdp",
@@ -7901,23 +7905,23 @@
       "key": "core_retail",
       "label": "Core Retail Sales",
       "unit": "pct",
-      "current": 0.006,
-      "currentDate": "2026-10-01",
+      "current": 0,
+      "currentDate": "2026-11-01",
       "y1": {
-        "value": 0.0016182,
-        "date": "2025-10-01"
+        "value": 0.004038,
+        "date": "2025-11-01"
       },
       "y3": {
-        "value": -0.0015901,
-        "date": "2023-10-01"
+        "value": -0.0008026,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.0142508,
-        "date": "2021-10-01"
+        "value": 0.008662999999999999,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": 0.0030597,
-        "date": "2016-10-01"
+        "value": 0.0009962999999999999,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -8439,31 +8443,35 @@
         {
           "date": "2026-10-01",
           "value": 0.006
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
         }
       ],
-      "direction": "up"
+      "direction": "down"
     },
     "real_retail": {
       "key": "real_retail",
       "label": "Real Retail Sales",
       "unit": "pct",
-      "current": -0.0013,
-      "currentDate": "2026-10-01",
+      "current": 0.001,
+      "currentDate": "2026-11-01",
       "y1": {
         "value": -0.0022754,
         "date": "2025-09-01"
       },
       "y3": {
-        "value": -0.006084000000000001,
-        "date": "2023-10-01"
+        "value": -0.0026593,
+        "date": "2023-11-01"
       },
       "y5": {
-        "value": 0.0049151,
-        "date": "2021-10-01"
+        "value": 0.001605,
+        "date": "2021-11-01"
       },
       "y10": {
-        "value": -0.0005962,
-        "date": "2016-10-01"
+        "value": -0.001076,
+        "date": "2016-11-01"
       },
       "series": [
         {
@@ -8977,6 +8985,10 @@
         {
           "date": "2026-10-01",
           "value": -0.0013
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0.001
         }
       ],
       "direction": "up"
