@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:42:45.958Z",
+  "updated": "2026-12-19T06:05:23.187Z",
   "groups": {
     "headline": [
       "uom_sentiment",
@@ -35,23 +35,23 @@
       "key": "uom_sentiment",
       "label": "UoM Consumer Sentiment",
       "unit": "index",
-      "current": 51.5,
-      "currentDate": "2026-11-01",
+      "current": 56.4,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 51,
-        "date": "2025-11-01"
+        "value": 52.9,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 61.3,
-        "date": "2023-11-01"
+        "value": 69.7,
+        "date": "2023-12-01"
       },
       "y5": {
-        "value": 67.4,
-        "date": "2021-11-01"
+        "value": 70.6,
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 93.8,
-        "date": "2016-11-01"
+        "value": 98.2,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -577,6 +577,10 @@
         {
           "date": "2026-11-01",
           "value": 51.5
+        },
+        {
+          "date": "2026-12-01",
+          "value": 56.4
         }
       ],
       "direction": "up"
@@ -2235,23 +2239,23 @@
       "key": "uom_expectation",
       "label": "UoM Consumer Expectation",
       "unit": "index",
-      "current": 52.9,
-      "currentDate": "2026-11-01",
+      "current": 58.7,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 51,
-        "date": "2025-11-01"
+        "value": 54.6,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 56.8,
-        "date": "2023-11-01"
+        "value": 67.4,
+        "date": "2023-12-01"
       },
       "y5": {
-        "value": 63.5,
-        "date": "2021-11-01"
+        "value": 68.3,
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 85.2,
-        "date": "2016-11-01"
+        "value": 89.5,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -2745,6 +2749,10 @@
         {
           "date": "2026-11-01",
           "value": 52.9
+        },
+        {
+          "date": "2026-12-01",
+          "value": 58.7
         }
       ],
       "direction": "up"
