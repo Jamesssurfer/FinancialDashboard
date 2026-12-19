@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:42:36.665Z",
+  "updated": "2026-12-19T06:05:13.357Z",
   "groups": {
     "headline": [
       "u3_rate",
@@ -8493,11 +8493,11 @@
       "key": "unemployment_claims",
       "label": "Unemployment Claims (Weekly)",
       "unit": "count",
-      "current": 193,
-      "currentDate": "2026-12-10",
+      "current": 181,
+      "currentDate": "2026-12-17",
       "y1": {
-        "value": 191,
-        "date": "2025-12-04"
+        "value": 236,
+        "date": "2025-12-11"
       },
       "series": [
         {
@@ -9079,6 +9079,10 @@
         {
           "date": "2026-12-10",
           "value": 193
+        },
+        {
+          "date": "2026-12-17",
+          "value": 181
         }
       ]
     },
@@ -9086,11 +9090,11 @@
       "key": "claims_4wk_ma",
       "label": "Unemployment Claims — 4 Week MA",
       "unit": "count",
-      "current": 191.5,
-      "currentDate": "2026-12-10",
+      "current": 186,
+      "currentDate": "2026-12-17",
       "y1": {
-        "value": 213.75,
-        "date": "2025-12-04"
+        "value": 215.75,
+        "date": "2025-12-11"
       },
       "series": [
         {
@@ -9660,6 +9664,10 @@
         {
           "date": "2026-12-10",
           "value": 191.5
+        },
+        {
+          "date": "2026-12-17",
+          "value": 186
         }
       ]
     }
