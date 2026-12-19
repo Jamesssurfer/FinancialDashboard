@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:42:31.499Z",
+  "updated": "2026-12-19T06:05:08.560Z",
   "groups": {
     "headline": [
       "cpi_yoy",
@@ -7293,23 +7293,23 @@
       "key": "prelim_uom",
       "label": "Prelim UoM Inflation Expectation",
       "unit": "pct",
-      "current": 0.043,
-      "currentDate": "2026-11-01",
+      "current": 0.035,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 0.047,
-        "date": "2025-11-01"
+        "value": 0.041,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 0.044,
-        "date": "2023-11-01"
+        "value": 0.031,
+        "date": "2023-12-01"
       },
       "y5": {
         "value": 0.049,
-        "date": "2021-11-01"
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 0.027,
-        "date": "2016-11-01"
+        "value": 0.023,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -7835,6 +7835,10 @@
         {
           "date": "2026-11-01",
           "value": 0.043
+        },
+        {
+          "date": "2026-12-01",
+          "value": 0.035
         }
       ],
       "direction": "down"
