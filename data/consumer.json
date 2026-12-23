@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:05:23.187Z",
+  "updated": "2026-12-23T00:47:48.637Z",
   "groups": {
     "headline": [
       "uom_sentiment",
@@ -589,23 +589,23 @@
       "key": "cb_confidence",
       "label": "CB Consumer Confidence",
       "unit": "index",
-      "current": 103.3,
-      "currentDate": "2026-11-01",
+      "current": 92.2,
+      "currentDate": "2026-12-01",
       "y1": {
-        "value": 88.7,
-        "date": "2025-11-01"
+        "value": 89.1,
+        "date": "2025-12-01"
       },
       "y3": {
-        "value": 102,
-        "date": "2023-11-01"
+        "value": 110.7,
+        "date": "2023-12-01"
       },
       "y5": {
-        "value": 109.5,
-        "date": "2021-11-01"
+        "value": 115.8,
+        "date": "2021-12-01"
       },
       "y10": {
-        "value": 107.1,
-        "date": "2016-11-01"
+        "value": 113.7,
+        "date": "2016-12-01"
       },
       "series": [
         {
@@ -1131,6 +1131,10 @@
         {
           "date": "2026-11-01",
           "value": 103.3
+        },
+        {
+          "date": "2026-12-01",
+          "value": 92.2
         }
       ],
       "direction": "up"
